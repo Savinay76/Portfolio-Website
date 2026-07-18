@@ -35,12 +35,55 @@ const About = () => {
         </div>
         <div className="certifications-box">
           <h4 className="sub-title">Certifications</h4>
-          <ul className="certs-list">
-            <li><strong>Java Programming</strong> — NPTEL</li>
-            <li><strong>HTML & CSS</strong> — Cisco Networking Academy</li>
-            <li><strong>JavaScript (1 & 2)</strong> — Cisco Networking Academy</li>
-            <li><strong>Deep Learning</strong> — NPTEL</li>
-          </ul>
+          <div className="certs-grid">
+            <div className="cert-card">
+              <div className="cert-badge" aria-hidden="true">
+                <svg stroke="currentColor" fill="none" strokeWidth="2" viewBox="0 0 24 24" height="1.2em" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div className="cert-info">
+                <h5>Java Programming</h5>
+                <p>NPTEL Certification</p>
+              </div>
+            </div>
+            
+            <div className="cert-card">
+              <div className="cert-badge" aria-hidden="true">
+                <svg stroke="currentColor" fill="none" strokeWidth="2" viewBox="0 0 24 24" height="1.2em" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div className="cert-info">
+                <h5>HTML & CSS</h5>
+                <p>Cisco Networking Academy</p>
+              </div>
+            </div>
+
+            <div className="cert-card">
+              <div className="cert-badge" aria-hidden="true">
+                <svg stroke="currentColor" fill="none" strokeWidth="2" viewBox="0 0 24 24" height="1.2em" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div className="cert-info">
+                <h5>JavaScript (1 & 2)</h5>
+                <p>Cisco Networking Academy</p>
+              </div>
+            </div>
+
+            <div className="cert-card">
+              <div className="cert-badge" aria-hidden="true">
+                <svg stroke="currentColor" fill="none" strokeWidth="2" viewBox="0 0 24 24" height="1.2em" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div className="cert-info">
+                <h5>Deep Learning</h5>
+                <p>NPTEL Certification</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     ),
