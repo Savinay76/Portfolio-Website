@@ -1,70 +1,60 @@
-# Getting Started with Create React App
+# Personal Portfolio Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A premium, fully responsive, and animated personal portfolio website built from scratch to showcase engineering skills, projects, and technical experience.
 
-## Available Scripts
+## Live Deployed Site
+🔗 **Live Demo:** [savinay-sathi-portfolio.vercel.app](https://savinay-sathi-portfolio.vercel.app)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Author
+* **Savinay Reddy Sathi** - *Full Stack React Developer* - [GitHub Profile](https://github.com/Savinay76)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech Stack
+* **Frontend Library:** React (v19.1.1)
+* **Styling & Theme:** Vanilla CSS3 (Custom properties, CSS variables, glassmorphic styling, media queries)
+* **Animations:** Custom Intersection Observer scroll reveals & scroll-driven parallax effects
+* **Icons:** Custom vector inline SVGs
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Features & Implementation
+1. **Fully Responsive Layout:** Optimized across mobile (375px), tablet (768px), and desktop (1280px) viewports with no horizontal overflows.
+2. **Responsive Hamburger Navigation:** Accessible slide-out menu drawer on mobile viewports with smooth transition controls.
+3. **Parallax Scrolling Effect:** Floating decorative background shapes in the Hero section translate at different speeds as the viewport scrolls, creating visual depth.
+4. **On-Scroll Animations:** Section reveals, staggered project cards, and active navigation indicators trigger precisely as elements enter the viewport.
+5. **Interactive Skill bars:** Visual category grids with progress indicators that animate to their target capacity when scrolled into view.
+6. **Form Validation & Status feedback:** Handled email form submission states (sending/success/error feedback) with clean interactive triggers.
+7. **Accessibility Features:** Includes semantic HTML5 tags, full keyboard focus/close controls (e.g., closing drawers with Escape key), high-contrast styling, ARIA descriptors, and support for the `prefers-reduced-motion` media query to disable animations for users with accessibility preferences.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Local Development & Setup
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Prerequisites
+Ensure you have [Node.js](https://nodejs.org/) installed (v18+ recommended).
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 1. Clone the Repository
+```bash
+git clone https://github.com/Savinay76/my-portfolio.git
+cd my-portfolio
+```
 
-### `npm run eject`
+### 2. Install Dependencies
+```bash
+npm install
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 3. Run the Development Server
+```bash
+npm start
+```
+This runs the app in development mode. Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 4. Build for Production
+```bash
+npm run build
+```
+This builds the app for production in the `build` folder, optimization-minified for maximum performance.
