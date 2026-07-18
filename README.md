@@ -3,7 +3,7 @@
 A premium, fully responsive, and animated personal portfolio website built from scratch to showcase engineering skills, projects, and technical experience.
 
 ## Live Deployed Site
-🔗 **Live Demo:** [savinay-sathi-portfolio.vercel.app](https://savinay-sathi-portfolio.vercel.app)
+🔗 **Live Demo:** [savinay-sathi-portfolio.vercel.app](https://portfolio-website-livid-omega-26.vercel.app/)
 
 ---
 
