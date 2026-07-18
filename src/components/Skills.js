@@ -11,11 +11,13 @@ const skillsData = [
       </svg>
     ),
     skills: [
-      { name: 'React.js & JavaScript (ES6+)', percentage: 90 },
-      { name: 'HTML5 & CSS3 / Styling', percentage: 95 },
-      { name: 'Node.js & RESTful APIs', percentage: 85 },
-      { name: 'JWT Authentication', percentage: 80 },
-      { name: 'MySQL / Database Design', percentage: 80 }
+      'React.js',
+      'JavaScript (ES6+)',
+      'Node.js',
+      'RESTful APIs',
+      'JWT Authentication',
+      'HTML5 & CSS3',
+      'MySQL'
     ]
   },
   {
@@ -26,11 +28,12 @@ const skillsData = [
       </svg>
     ),
     skills: [
-      { name: 'Python (ML/DL Programming)', percentage: 85 },
-      { name: 'Java Programming', percentage: 85 },
-      { name: 'Machine Learning & Deep Learning', percentage: 75 },
-      { name: 'SQL Query Tuning', percentage: 80 },
-      { name: 'Object-Oriented Programming (OOP)', percentage: 85 }
+      'Python',
+      'Java',
+      'Machine Learning',
+      'Deep Learning',
+      'SQL Programming',
+      'Object-Oriented Programming (OOP)'
     ]
   },
   {
@@ -43,11 +46,11 @@ const skillsData = [
       </svg>
     ),
     skills: [
-      { name: 'Docker / Containerization', percentage: 80 },
-      { name: 'Git & GitHub Workflows', percentage: 90 },
-      { name: 'Containerized Development', percentage: 75 },
-      { name: 'Responsive Web Layouts', percentage: 95 },
-      { name: 'C Programming', percentage: 70 }
+      'Docker',
+      'Git & GitHub',
+      'Containerized Development',
+      'Responsive Web Layouts',
+      'C Language'
     ]
   }
 ];
@@ -63,8 +66,8 @@ const Skills = () => {
     >
       <div className="app-container">
         <div className="section-header">
-          <h2 className="section-title">My Skills</h2>
-          <p className="section-subtitle">Proficiencies in modern web frameworks, AI/ML concepts, languages, and containerized development tools</p>
+          <h2 className="section-title">Skills & Technologies</h2>
+          <p className="section-subtitle">Key software engineering languages, frameworks, and containerized tools utilized across my projects</p>
         </div>
 
         <div className="skills-grid">
@@ -74,24 +77,11 @@ const Skills = () => {
                 {cat.icon}
                 {cat.category}
               </h3>
-              <div className="skills-list">
+              <div className="skills-badges-list">
                 {cat.skills.map((skill, sIdx) => (
-                  <div className="skill-item" key={sIdx}>
-                    <div className="skill-info">
-                      <span className="skill-name">{skill.name}</span>
-                      <span className="skill-percentage">{skill.percentage}%</span>
-                    </div>
-                    <div className="skill-progress-bar">
-                      <div 
-                        className="skill-progress-fill" 
-                        style={{ width: isVisible ? `${skill.percentage}%` : '0%' }}
-                        role="progressbar"
-                        aria-valuenow={skill.percentage}
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                        aria-label={skill.name}
-                      />
-                    </div>
+                  <div className="skill-badge-chip" key={sIdx}>
+                    <span className="skill-badge-icon" aria-hidden="true">✓</span>
+                    <span className="skill-badge-name">{skill}</span>
                   </div>
                 ))}
               </div>
